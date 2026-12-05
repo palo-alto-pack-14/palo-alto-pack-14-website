@@ -55,68 +55,106 @@ permalink: /faq/
     <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
   </summary>
   <div class="mt-3 text-lg leading-7">
+    <p>A new Scout's first year costs about <span class="font-semibold">$440–$475</span>, plus any optional activities. There are three costs:</p>
 
-    <!-- Fee Breakdown -->
-    <h4 class="mt-0 mb-4 text-base font-bold tracking-wide uppercase text-cub-blue">Fee Breakdown for 2026–2027</h4>
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-4 mt-4 sm:grid-cols-2 lg:grid-cols-3">
       <div class="p-4 rounded-xl ring-1 ring-slate-200">
-        <p class="text-sm font-semibold text-cub-blue">Scouting America Registration Fee</p>
-        <p class="mt-1 text-2xl font-bold">$85</p>
-      </div>
-      <div class="p-4 rounded-xl ring-1 ring-slate-200">
-        <p class="text-sm font-semibold text-cub-blue">Pacific Skyline Council Registration Fee</p>
-        <p class="mt-1 text-2xl font-bold">$85</p>
+        <p class="text-sm font-semibold text-cub-blue">Membership Fee</p>
+        <p class="mt-1 text-2xl font-bold">$228<span class="text-base font-normal text-slate-600"> / year</span></p>
+        <p class="mt-1 text-sm text-slate-600">Paid online to Scouting America when you register. Renews every February. In 2027 you'll pay for part of a year (see the next question).</p>
       </div>
       <div class="p-4 rounded-xl ring-1 ring-slate-200">
         <p class="text-sm font-semibold text-cub-blue">Pack 14 Dues</p>
-        <p class="mt-1 text-2xl font-bold">$175</p>
+        <p class="mt-1 text-2xl font-bold">$175<span class="text-base font-normal text-slate-600"> / year</span></p>
+        <p class="mt-1 text-sm text-slate-600">Paid to Pack 14 by Zelle or check. Covers August through May. Less if you join after September (table below).</p>
       </div>
       <div class="p-4 rounded-xl ring-1 ring-slate-200">
-        <p class="text-sm font-semibold text-cub-blue">Cub Scout Uniform & Handbook</p>
+        <p class="text-sm font-semibold text-cub-blue">Uniform &amp; Handbook</p>
         <p class="mt-1 text-2xl font-bold">$35–$70</p>
-      </div>
-      <div class="p-4 rounded-xl ring-1 ring-slate-200">
-        <p class="text-sm font-semibold text-cub-blue">Optional: Activities</p>
-        <p class="mt-1 text-sm text-slate-600">Additional activities such as overnight campouts, field trips, museums, and sporting events have additional costs.</p>
-      </div>
-      <div class="p-4 rounded-xl bg-cub-gold/20 ring-1 ring-cub-gold/40">
-        <p class="text-sm font-semibold text-cub-blue">Total Annual Cost</p>
-        <p class="mt-1 text-2xl font-bold">$380+</p>
-        <p class="mt-1 text-sm text-slate-600">Plus optional activities</p>
+        <p class="mt-1 text-sm text-slate-600">From the Scout Shop. Each rank has its own handbook.</p>
       </div>
     </div>
+    <p class="mt-4 text-base text-slate-600">Optional activities like campouts, field trips, and sporting events cost extra.</p>
 
-    <!-- Types of Fees -->
-    <h4 class="mt-8 mb-2 text-base font-bold tracking-wide uppercase text-cub-blue">Types of Fees</h4>
-    <p>There are two types of fees: registration fees and Pack dues. Scouting America and Pacific Skyline Council registration fees are paid at the time of registration and support the Scouting program at the national, council, and district levels.</p>
-    <p class="mt-3">Pack dues are collected at the beginning of each Scouting year and cover the operating costs of our Pack, including each Scout's awards and patches, Den activities, volunteer registration, and expenses for official Pack events. If a Scout joins later in the year, dues are prorated based on the join date.</p>
-    <p class="mt-3">We strive to keep costs as low as possible while delivering a fun, engaging, and well-rounded Cub Scout experience.</p>
+    <h4 class="mt-8 mb-2 text-base font-bold tracking-wide uppercase text-cub-blue">What the Fees Pay For</h4>
+    <ul class="space-y-2 list-disc pl-6">
+      <li><span class="font-semibold">Membership fee:</span> Scouting America's national program (including liability insurance and youth protection) and Pacific Skyline Council's local camps, service centers, staff, and trainings.</li>
+      <li><span class="font-semibold">Pack dues:</span> Running our Pack, including your Scout's awards and patches, den activities, volunteer registration, and official Pack events. Pack 14 runs entirely on parent volunteers.</li>
+    </ul>
 
-    <!-- Prorated Dues -->
-    <h4 class="mt-8 mb-4 text-base font-bold tracking-wide uppercase text-cub-blue">Prorated Pack Dues</h4>
-    <p>Pack Dues cover the program year beginning August 1 and ending May 31. If you are joining after August, dues are prorated at $18 per remaining program month.</p>
+    <h4 class="mt-8 mb-2 text-base font-bold tracking-wide uppercase text-cub-blue">Why It's Worth It</h4>
+    <p>Scouting is one of the best investments you can make in your child's future. Through outdoor adventures, service projects, and time with their den, Scouts build friendships, confidence, leadership skills, and strong values that last a lifetime. Your fees help keep that experience going: they fund volunteer training, council camps, and quality programs.</p>
+    <p class="mt-3">We work to keep costs as low as possible while giving every Scout a fun, well-rounded experience. If cost is a concern, the council offers <a href="https://www.pacsky.org/financial-assistance" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">financial assistance</a>.</p>
+
+    <h4 class="mt-8 mb-2 text-base font-bold tracking-wide uppercase text-cub-blue">Joining After September?</h4>
+    <p>Families who join in August or September pay full dues. After that, dues go down by $20 for each month that has passed.</p>
     <div class="mt-4 overflow-hidden rounded-xl ring-1 ring-slate-200 max-w-sm">
       <table class="w-full text-center">
         <thead>
           <tr class="bg-blue-50">
-            <th class="px-4 py-2 font-semibold">Registration Month</th>
-            <th class="px-4 py-2 font-semibold">Prorated Pack Dues</th>
+            <th class="px-4 py-2 font-semibold">Month You Join</th>
+            <th class="px-4 py-2 font-semibold">Pack Dues</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">August</td><td class="px-4 py-1.5">$175</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">September</td><td class="px-4 py-1.5">$158</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">October</td><td class="px-4 py-1.5">$140</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">November</td><td class="px-4 py-1.5">$123</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">December</td><td class="px-4 py-1.5">$105</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">January</td><td class="px-4 py-1.5">$88</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">February</td><td class="px-4 py-1.5">$70</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">March</td><td class="px-4 py-1.5">$53</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">August–September</td><td class="px-4 py-1.5">$175</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">October</td><td class="px-4 py-1.5">$155</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">November</td><td class="px-4 py-1.5">$135</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">December</td><td class="px-4 py-1.5">$115</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">January</td><td class="px-4 py-1.5">$95</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">February</td><td class="px-4 py-1.5">$75</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">March</td><td class="px-4 py-1.5">$55</td></tr>
           <tr class="border-t border-slate-100"><td class="px-4 py-1.5">April</td><td class="px-4 py-1.5">$35</td></tr>
-          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">May</td><td class="px-4 py-1.5">$18</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">May</td><td class="px-4 py-1.5">$15</td></tr>
         </tbody>
       </table>
     </div>
+  </div>
+</details>
+
+<details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
+  <summary class="text-xl font-bold cursor-pointer text-cub-blue list-none flex items-center justify-between">
+    What's changing with membership fees in 2027?
+    <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+  </summary>
+  <div class="mt-3 text-lg leading-7">
+    <p>Scouting America and Pacific Skyline Council have raised their membership fees for 2027. They are also moving everyone to a single renewal date in February.</p>
+    <ul class="mt-3 space-y-2 list-disc pl-6">
+      <li>The membership fee for Cub Scouts is now <span class="font-semibold">$19 per month</span> ($228 per year).</li>
+      <li>In 2027, you pay once, only for the months from your renewal or join date through February 2028. After that, everyone renews each February.</li>
+      <li>Pack 14 dues are separate and are not part of this change.</li>
+    </ul>
+    <p class="mt-3"><span class="font-semibold">Example:</span> If your Scout's membership expires in August 2027, you'll pay for September 2027 through February 2028: 6 months × $19 = $114.</p>
+
+    <h4 class="mt-8 mb-2 text-base font-bold tracking-wide uppercase text-cub-blue">2027 Cub Scout Membership Fees</h4>
+    <div class="mt-4 overflow-x-auto rounded-xl ring-1 ring-slate-200 max-w-md">
+      <table class="w-full text-center">
+        <thead>
+          <tr class="bg-blue-50">
+            <th class="px-4 py-2 font-semibold">Month</th>
+            <th class="px-4 py-2 font-semibold">Renewing<br><span class="text-sm font-normal">(month membership expires)</span></th>
+            <th class="px-4 py-2 font-semibold">New Scout<br><span class="text-sm font-normal">(month you join)</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">January</td><td class="px-4 py-1.5">$247</td><td class="px-4 py-1.5">$266</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">February</td><td class="px-4 py-1.5">$228</td><td class="px-4 py-1.5">$247</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">March</td><td class="px-4 py-1.5">$209</td><td class="px-4 py-1.5">$228</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">April</td><td class="px-4 py-1.5">$190</td><td class="px-4 py-1.5">$209</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">May</td><td class="px-4 py-1.5">$171</td><td class="px-4 py-1.5">$190</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">June</td><td class="px-4 py-1.5">$152</td><td class="px-4 py-1.5">$171</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">July</td><td class="px-4 py-1.5">$133</td><td class="px-4 py-1.5">$152</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">August</td><td class="px-4 py-1.5">$114</td><td class="px-4 py-1.5">$133</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">September</td><td class="px-4 py-1.5">$95</td><td class="px-4 py-1.5">$114</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">October</td><td class="px-4 py-1.5">$76</td><td class="px-4 py-1.5">$95</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">November</td><td class="px-4 py-1.5">$57</td><td class="px-4 py-1.5">$76</td></tr>
+          <tr class="border-t border-slate-100"><td class="px-4 py-1.5">December*</td><td class="px-4 py-1.5">$266</td><td class="px-4 py-1.5">$285</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-2 text-sm text-slate-600">*December covers you through February 2029.</p>
+
+    <p class="mt-6">For full details, see the council's <a href="https://www.pacsky.org/faq-2027-membership-fees" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">2027 membership fee FAQ</a> and <a href="https://6b2ef56b-12ec-47ff-9856-2957fe79079e.filesusr.com/ugd/976f71_5e7613e758ed4d688b76471c1fbe1446.pdf" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">fee tables (PDF)</a>. If cost is a concern, the council offers <a href="https://www.pacsky.org/financial-assistance" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">financial assistance</a>.</p>
   </div>
 </details>
 

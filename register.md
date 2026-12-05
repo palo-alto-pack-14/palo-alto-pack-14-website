@@ -59,7 +59,7 @@ permalink: /register/
           Pay Pack 14 dues
         </h3>
         <p class="mt-3 text-slate-600">
-          $175 covers awards, patches, den activities, volunteer registration, and official pack events. Program year runs August 1 – May 31. Joining after August? Dues are prorated at $18/month remaining.
+          $175 covers awards, patches, den activities, volunteer registration, and official pack events. Program year runs August 1 – May 31. Full dues apply if you join by September 30. After that, dues go down $20 for each month that has passed.
         </p>
         <dl class="mt-5 text-sm text-slate-500 space-y-1">
           <div class="flex gap-2"><dt class="font-semibold text-cub-blue/80 min-w-24">Zelle:</dt><dd>treasurer@paloaltopack14.org</dd></div>
