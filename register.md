@@ -30,10 +30,10 @@ permalink: /register/
           Register with Scouting America
         </h3>
         <p class="mt-3 text-slate-600">
-          Complete a BSA youth application for your child. You'll pay BSA national registration ($85) and Pacific Skyline Council ($85) for the next 12 months. Optional: add <em>Scout Life</em> magazine for $15.
+          Complete a BSA youth application for your child. The membership fee (Scouting America and Pacific Skyline Council) is $19 per month. In 2027 you pay only through February 2028, so the amount depends on the month you join. See the <a href="/faq/" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">FAQ</a> for the full table. Optional: add <em>Scout Life</em> magazine for $15.
         </p>
         <p class="mt-3 text-sm text-slate-500">
-          <strong class="text-cub-blue">Returning Scouts:</strong> BSA bills 12 months from your last registration, so you may not owe anything yet.
+          <strong class="text-cub-blue">Returning Scouts:</strong> You renew in the month your membership expires. In 2027 you'll pay only through February 2028, and after that everyone renews each February.
         </p>
         <dl class="mt-5 text-sm text-slate-500 space-y-1">
           <div class="flex gap-2"><dt class="font-semibold text-cub-blue/80 min-w-24">Where:</dt><dd>Online at tinyurl.com/JoinPack14</dd></div>
@@ -44,7 +44,7 @@ permalink: /register/
              target="_blank" rel="noopener"
              class="flex items-baseline justify-between gap-4 px-5 py-4 transition rounded-xl bg-cub-blue ring-1 ring-cub-blue hover:bg-blue-900">
             <span class="text-xs font-semibold tracking-[0.2em] uppercase text-cub-gold/90">Register with BSA</span>
-            <span class="text-xl font-extrabold text-cub-gold">$170</span>
+            <span class="text-xl font-extrabold text-cub-gold">$19/mo</span>
           </a>
         </div>
       </article>
