@@ -19,7 +19,7 @@ permalink: /faq/
     What is the time commitment?
     <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
   </summary>
-  <p class="mt-3 text-lg leading-7">Cub Scouts typically meets once or twice a month for den meetings, plus a monthly Pack meeting. Most meetings run about an hour. There are also optional events throughout the year like camping trips, service projects, and special activities. We understand families are busy, and participation is flexible!</p>
+  <p class="mt-3 text-lg leading-7">Cub Scouts typically meets once or twice a month for den meetings, plus a monthly Pack meeting. Most meetings run about an hour. There are also optional events throughout the year like camping trips, service projects, and special activities. We understand families are busy, so join the optional events that work for your schedule.</p>
 </details>
 
 <details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
@@ -32,21 +32,16 @@ permalink: /faq/
 
 <details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
   <summary class="text-xl font-bold cursor-pointer text-cub-blue list-none flex items-center justify-between">
-    What's my role as a parent or guardian?
+    What's expected of parents and guardians?
     <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
   </summary>
-  <p class="mt-3 text-lg leading-7">Parental involvement is encouraged and makes Scouting a richer experience for everyone. At minimum, we ask that a parent or guardian accompany their scout to meetings.</p>
-</details>
-
-<details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
-  <summary class="text-xl font-bold cursor-pointer text-cub-blue list-none flex items-center justify-between">
-    How else can parents or guardians get involved?
-    <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-  </summary>
-  <p class="mt-3 text-lg leading-7">Cub Scouts is a family program, and our Pack runs best when everyone pitches in. Every family plays a role in making the experience fun, organized, and meaningful for the Scouts. Simply put, the Pack cannot operate without volunteers.</p>
-  <p class="mt-3 text-lg leading-7">We ask parents to support Den Leaders and Pack Leaders by volunteering when opportunities arise. We understand that schedules are busy and it is not always possible to help every time, and that is completely okay. No one is expected to volunteer at every event.</p>
-  <p class="mt-3 text-lg leading-7">There are many different ways to get involved throughout the year. Some roles are quick and easy, such as helping set up or clean up at a Pack meeting. Other opportunities involve a bigger commitment, such as helping run an event, serving as a Den Leader, or joining the Pack Committee.</p>
-  <p class="mt-3 text-lg leading-7">If you're ready to lead a den or Pack activity, please talk with our Cubmaster and fill out an <a href="https://tinyurl.com/JoinPack14" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">adult application</a>.</p>
+  <p class="mt-3 text-lg leading-7">Cub Scouts is a family program. Parents and guardians are part of the den, and your Scout gets the most out of Scouting when you're doing it with them.</p>
+  <ul class="mt-3 space-y-2 text-lg leading-7 list-disc pl-6">
+    <li><span class="font-semibold">At every meeting:</span> A parent or guardian comes with their Scout and joins in. Help with the activity and work on adventures together. Den Leaders are parent volunteers too, and an extra set of hands makes a big difference.</li>
+    <li><span class="font-semibold">Throughout the year:</span> Pitch in when you can, like helping set up or clean up at a Pack meeting or lending a hand at an event. No one is expected to help with everything, but every family helps with something.</li>
+    <li><span class="font-semibold">Ready for more?</span> Lead a den activity, help run an event, become a Den Leader, or join the Pack Committee. Talk with our Cubmaster and fill out an <a href="https://tinyurl.com/JoinPack14" target="_blank" rel="noopener" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">adult application</a>.</li>
+  </ul>
+  <p class="mt-3 text-lg leading-7">The more families who get involved, the better the experience is for every Scout.</p>
 </details>
 
 <details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
@@ -61,7 +56,7 @@ permalink: /faq/
       <div class="p-4 rounded-xl ring-1 ring-slate-200">
         <p class="text-sm font-semibold text-cub-blue">Membership Fee</p>
         <p class="mt-1 text-2xl font-bold">$228<span class="text-base font-normal text-slate-600"> / year</span></p>
-        <p class="mt-1 text-sm text-slate-600">Paid online to Scouting America when you register. Renews every February. In 2027 you'll pay for part of a year (see the next question).</p>
+        <p class="mt-1 text-sm text-slate-600">Paid online to Scouting America when you register. Renews every February. In 2027 you'll pay for part of a year (see "What's changing with membership fees in 2027?" below).</p>
       </div>
       <div class="p-4 rounded-xl ring-1 ring-slate-200">
         <p class="text-sm font-semibold text-cub-blue">Pack 14 Dues</p>
@@ -110,6 +105,18 @@ permalink: /faq/
       </table>
     </div>
   </div>
+</details>
+
+<details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
+  <summary class="text-xl font-bold cursor-pointer text-cub-blue list-none flex items-center justify-between">
+    How do I pay Pack dues?
+    <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+  </summary>
+  <p class="mt-3 text-lg leading-7">Pay by Zelle or check. Both avoid extra fees for you and the Pack. In the memo, include your child's name and their BSA member number (if you have one).</p>
+  <ul class="mt-3 space-y-2 text-lg">
+    <li><span class="font-semibold">Zelle:</span> Send to treasurer@paloaltopack14.org</li>
+    <li><span class="font-semibold">Check:</span> Made out to Covenant Presbyterian Church Cub Scout</li>
+  </ul>
 </details>
 
 <details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
@@ -171,19 +178,7 @@ permalink: /faq/
     Where can I buy the uniform and handbook?
     <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
   </summary>
-  <p class="mt-3 text-lg leading-7">The Scout Store in Palo Alto (1305 Middlefield Rd #2, Palo Alto, CA 94301) is the one stop shop for all your Cub Scout needs. The <a href="https://www.scoutshop.org/" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">online Scout Shop</a> is also a great option.</p>
-</details>
-
-<details class="p-6 bg-white rounded-xl ring-1 ring-slate-200 group">
-  <summary class="text-xl font-bold cursor-pointer text-cub-blue list-none flex items-center justify-between">
-    How do I pay Pack dues?
-    <svg class="w-5 h-5 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-  </summary>
-  <p class="mt-3 text-lg leading-7">Dues may be paid using either Zelle or by check. These are the preferred methods, as they avoid additional fees to both you and the Pack. Please include the name of your child and their BSA number (if available) in the memo.</p>
-  <ul class="mt-3 space-y-2 text-lg">
-    <li><span class="font-semibold">Zelle:</span> Send to treasurer@paloaltopack14.org</li>
-    <li><span class="font-semibold">Check:</span> Made out to Covenant Presbyterian Church Cub Scout</li>
-  </ul>
+  <p class="mt-3 text-lg leading-7">The Scout Shop in Palo Alto (1305 Middlefield Rd #2, Palo Alto, CA 94301) is the one-stop shop for all your Cub Scout needs. The <a href="https://www.scoutshop.org/" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">online Scout Shop</a> is also a great option.</p>
 </details>
 
 <p class="mt-4 text-lg leading-7">Questions or suggestions? Email our New Member Coordinator: <a href="mailto:info@paloaltopack14.org" class="text-cub-blue underline decoration-cub-blue/30 underline-offset-2 hover:decoration-cub-blue">info@paloaltopack14.org</a></p>
